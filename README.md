@@ -14,11 +14,11 @@ x install dalfox
 
 ## Code insight
 
-Total: **165,835** lines of code across **387** files in the top 5 languages.
+Total: **166,368** lines of code across **387** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 140,529 | 13,482 | 11,374 | 271 |
+| Rust | 141,062 | 13,472 | 11,399 | 271 |
 | Toml | 9,607 | 554 | 1,090 | 76 |
 | Crystal | 6,520 | 1,913 | 982 | 28 |
 | Json | 3,234 | 0 | 0 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.13.1` (2026-11-23)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,429 · **Forks**: 596 · **Open issues**: 549 · **Contributors**: 58
+- **Stars**: 5,438 · **Forks**: 596 · **Open issues**: 549 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1196 · **Open PRs**: 4 · **Closed issues**: 548 · **Open issues**: 1 · **Commits**: 3501
+- **Releases**: 83 · **Merged PRs**: 1208 · **Open PRs**: 1 · **Closed issues**: 548 · **Open issues**: 1 · **Commits**: 3513
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 213 | 4 | 29 | 1 | 0 |
-| last60d | 2026-10-07 | 3 | 307 | 4 | 71 | 1 | 0 |
-| 90d | 2026-09-07 | 4 | 373 | 4 | 72 | 1 | 0 |
-| last180d | 2026-06-09 | 10 | 621 | 4 | 133 | 1 | 0 |
-| 360d | 2025-12-11 | 14 | 797 | 4 | 174 | 1 | 0 |
-| last720d | 2024-12-16 | 17 | 951 | 4 | 239 | 1 | 1936 |
+| 30d | 2026-11-08 | 2 | 206 | 1 | 15 | 1 | 209 |
+| last60d | 2026-10-09 | 2 | 313 | 1 | 63 | 1 | 320 |
+| 90d | 2026-09-09 | 4 | 382 | 1 | 72 | 1 | 397 |
+| last180d | 2026-06-11 | 10 | 627 | 1 | 132 | 1 | 653 |
+| 360d | 2025-12-13 | 14 | 809 | 1 | 174 | 1 | 1099 |
+| last720d | 2024-12-18 | 17 | 963 | 1 | 239 | 1 | 1948 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for dalfox lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:47:01Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:02Z._
