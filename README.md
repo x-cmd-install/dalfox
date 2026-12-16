@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,465 · **Forks**: 598 · **Open issues**: 550 · **Contributors**: 58
+- **Stars**: 5,472 · **Forks**: 598 · **Open issues**: 550 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 188 | 1 | 12 | 1 | 185 |
-| last60d | 2026-10-16 | 2 | 320 | 1 | 63 | 2 | 323 |
-| 90d | 2026-09-16 | 3 | 388 | 1 | 72 | 2 | 399 |
-| last180d | 2026-06-18 | 9 | 620 | 1 | 127 | 2 | 657 |
-| 360d | 2025-12-20 | 14 | 827 | 1 | 174 | 2 | 1118 |
-| last720d | 2024-12-25 | 17 | 982 | 1 | 236 | 2 | 1969 |
+| 30d | 2026-11-16 | 1 | 188 | 1 | 12 | 1 | 185 |
+| last60d | 2026-10-17 | 2 | 318 | 1 | 63 | 2 | 323 |
+| 90d | 2026-09-17 | 3 | 388 | 1 | 72 | 2 | 399 |
+| last180d | 2026-06-19 | 9 | 618 | 1 | 127 | 2 | 657 |
+| 360d | 2025-12-21 | 14 | 827 | 1 | 174 | 2 | 1118 |
+| last720d | 2024-12-26 | 17 | 982 | 1 | 235 | 2 | 1969 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for dalfox lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:15:58Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:37:04Z._
