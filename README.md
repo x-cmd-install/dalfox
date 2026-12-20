@@ -14,15 +14,15 @@ x install dalfox
 
 ## Code insight
 
-Total: **168,339** lines of code across **389** files in the top 5 languages.
+Total: **170,235** lines of code across **389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 142,577 | 13,309 | 11,489 | 273 |
-| Toml | 9,607 | 554 | 1,090 | 76 |
+| Rust | 144,550 | 13,317 | 11,607 | 273 |
+| Toml | 9,608 | 554 | 1,090 | 76 |
 | Crystal | 6,520 | 1,912 | 982 | 28 |
 | Json | 3,234 | 0 | 0 | 5 |
-| JavaScript | 2,670 | 133 | 123 | 7 |
+| JavaScript | 2,698 | 136 | 123 | 7 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.13.1` (2026-11-23)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-20
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,481 · **Forks**: 600 · **Open issues**: 549 · **Contributors**: 58
+- **Stars**: 5,482 · **Forks**: 600 · **Open issues**: 549 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 1228 · **Open PRs**: 1 · **Closed issues**: 547 · **Open issues**: 2 · **Commits**: 3534
+- **Releases**: 83 · **Merged PRs**: 1235 · **Open PRs**: 0 · **Closed issues**: 547 · **Open issues**: 2 · **Commits**: 3593
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 183 | 1 | 12 | 1 | 185 |
-| last60d | 2026-10-20 | 2 | 307 | 1 | 59 | 2 | 323 |
-| 90d | 2026-09-20 | 3 | 380 | 1 | 72 | 2 | 399 |
-| last180d | 2026-06-22 | 8 | 607 | 1 | 118 | 2 | 657 |
-| 360d | 2025-12-24 | 14 | 826 | 1 | 174 | 2 | 1118 |
-| last720d | 2024-12-29 | 17 | 981 | 1 | 235 | 2 | 1965 |
+| 30d | 2026-11-20 | 1 | 189 | 0 | 12 | 1 | 153 |
+| last60d | 2026-10-21 | 2 | 314 | 0 | 59 | 2 | 366 |
+| 90d | 2026-09-21 | 3 | 386 | 0 | 72 | 2 | 432 |
+| last180d | 2026-06-23 | 8 | 614 | 0 | 118 | 2 | 686 |
+| 360d | 2025-12-25 | 14 | 832 | 0 | 174 | 2 | 1165 |
+| last720d | 2024-12-30 | 17 | 988 | 0 | 235 | 2 | 2024 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for dalfox lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:24:20Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:45:12Z._
