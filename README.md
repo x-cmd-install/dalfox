@@ -14,13 +14,13 @@ x install dalfox
 
 ## Code insight
 
-Total: **217,593** lines of code across **467** files in the top 5 languages.
+Total: **218,964** lines of code across **471** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 191,830 | 14,236 | 13,985 | 351 |
+| Rust | 193,189 | 14,805 | 14,145 | 354 |
 | Toml | 9,624 | 558 | 1,098 | 76 |
-| Crystal | 6,538 | 1,919 | 982 | 28 |
+| Crystal | 6,540 | 1,923 | 982 | 29 |
 | Json | 3,226 | 0 | 0 | 5 |
 | JavaScript | 2,698 | 136 | 123 | 7 |
 
@@ -42,57 +42,57 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.13.2` (2026-12-23)
-- **Last commit**: 2026-12-26
+- **Latest**: `v3.4.0` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 5,497 · **Forks**: 601 · **Open issues**: 549 · **Contributors**: 59
+- **Stars**: 5,503 · **Forks**: 602 · **Open issues**: 549 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 1263 · **Open PRs**: 2 · **Closed issues**: 549 · **Open issues**: 0 · **Commits**: 3776
+- **Releases**: 85 · **Merged PRs**: 1268 · **Open PRs**: 2 · **Closed issues**: 549 · **Open issues**: 0 · **Commits**: 3796
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 123 | 2 | 1 | 0 | 273 |
-| last60d | 2026-10-28 | 3 | 328 | 2 | 59 | 0 | 474 |
-| 90d | 2026-09-28 | 4 | 385 | 2 | 73 | 0 | 574 |
-| last180d | 2026-06-30 | 8 | 626 | 2 | 106 | 0 | 834 |
-| 360d | 2026-01-01 | 15 | 856 | 2 | 176 | 0 | 1318 |
-| last720d | 2025-01-06 | 18 | 1015 | 2 | 236 | 0 | 2207 |
+| 30d | 2026-11-28 | 2 | 122 | 2 | 1 | 0 | 287 |
+| last60d | 2026-10-29 | 4 | 330 | 2 | 51 | 0 | 488 |
+| 90d | 2026-09-29 | 5 | 390 | 2 | 73 | 0 | 588 |
+| last180d | 2026-07-01 | 9 | 629 | 2 | 106 | 0 | 848 |
+| 360d | 2026-01-02 | 16 | 860 | 2 | 176 | 0 | 1332 |
+| last720d | 2025-01-07 | 19 | 1020 | 2 | 236 | 0 | 2226 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksum.txt](https://github.com/hahwul/dalfox/releases/download/v3.3.0/checksum.txt) | 155 B | `other` |
-| [dalfox-v3.3.0-linux-aarch64-musl.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64-musl.tar.gz) | 6.3 MiB | `native/linux/arm64/musl` |
-| [dalfox-v3.3.0-linux-aarch64-musl.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64-musl.tar.gz.sha256) | 106 B | `native/linux/arm64/musl` |
-| [dalfox-v3.3.0-linux-aarch64.deb](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.deb) | 4.3 MiB | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-aarch64.deb.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.deb.sha256) | 98 B | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-aarch64.rpm](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.rpm) | 5.0 MiB | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-aarch64.rpm.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.rpm.sha256) | 98 B | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-aarch64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.tar.gz) | 6.4 MiB | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-aarch64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-aarch64.tar.gz.sha256) | 101 B | `native/linux/arm64` |
-| [dalfox-v3.3.0-linux-x86_64-musl.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
-| [dalfox-v3.3.0-linux-x86_64-musl.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64-musl.tar.gz.sha256) | 105 B | `native/linux/x64/musl` |
-| [dalfox-v3.3.0-linux-x86_64.deb](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.deb) | 4.9 MiB | `native/linux/x64` |
-| [dalfox-v3.3.0-linux-x86_64.deb.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.deb.sha256) | 97 B | `native/linux/x64` |
-| [dalfox-v3.3.0-linux-x86_64.rpm](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.rpm) | 5.3 MiB | `native/linux/x64` |
-| [dalfox-v3.3.0-linux-x86_64.rpm.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.rpm.sha256) | 97 B | `native/linux/x64` |
-| [dalfox-v3.3.0-linux-x86_64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.tar.gz) | 6.8 MiB | `native/linux/x64` |
-| [dalfox-v3.3.0-linux-x86_64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-linux-x86_64.tar.gz.sha256) | 100 B | `native/linux/x64` |
-| [dalfox-v3.3.0-macos-aarch64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-macos-aarch64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
-| [dalfox-v3.3.0-macos-aarch64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-macos-aarch64.tar.gz.sha256) | 101 B | `native/darwin/arm64` |
-| [dalfox-v3.3.0-macos-x86_64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-macos-x86_64.tar.gz) | 6.6 MiB | `native/darwin/x64` |
-| [dalfox-v3.3.0-macos-x86_64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-macos-x86_64.tar.gz.sha256) | 100 B | `native/darwin/x64` |
-| [dalfox-v3.3.0-windows-x86_64.zip](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-windows-x86_64.zip) | 6.9 MiB | `native/win/x64` |
-| [dalfox-v3.3.0-windows-x86_64.zip.sha256](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox-v3.3.0-windows-x86_64.zip.sha256) | 169 B | `native/win/x64` |
-| [dalfox.cdx.xml](https://github.com/hahwul/dalfox/releases/download/v3.3.0/dalfox.cdx.xml) | 368.2 KiB | `other` |
+| [checksum.txt](https://github.com/hahwul/dalfox/releases/download/v3.4.0/checksum.txt) | 155 B | `other` |
+| [dalfox-v3.4.0-linux-aarch64-musl.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64-musl.tar.gz) | 8.8 MiB | `native/linux/arm64/musl` |
+| [dalfox-v3.4.0-linux-aarch64-musl.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64-musl.tar.gz.sha256) | 106 B | `native/linux/arm64/musl` |
+| [dalfox-v3.4.0-linux-aarch64.deb](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.deb) | 5.8 MiB | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-aarch64.deb.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.deb.sha256) | 98 B | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-aarch64.rpm](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.rpm) | 6.8 MiB | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-aarch64.rpm.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.rpm.sha256) | 98 B | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-aarch64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.tar.gz) | 8.8 MiB | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-aarch64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.tar.gz.sha256) | 101 B | `native/linux/arm64` |
+| [dalfox-v3.4.0-linux-x86_64-musl.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64-musl.tar.gz) | 9.5 MiB | `native/linux/x64/musl` |
+| [dalfox-v3.4.0-linux-x86_64-musl.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64-musl.tar.gz.sha256) | 105 B | `native/linux/x64/musl` |
+| [dalfox-v3.4.0-linux-x86_64.deb](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.deb) | 6.7 MiB | `native/linux/x64` |
+| [dalfox-v3.4.0-linux-x86_64.deb.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.deb.sha256) | 97 B | `native/linux/x64` |
+| [dalfox-v3.4.0-linux-x86_64.rpm](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.rpm) | 7.2 MiB | `native/linux/x64` |
+| [dalfox-v3.4.0-linux-x86_64.rpm.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.rpm.sha256) | 97 B | `native/linux/x64` |
+| [dalfox-v3.4.0-linux-x86_64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.tar.gz) | 9.4 MiB | `native/linux/x64` |
+| [dalfox-v3.4.0-linux-x86_64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.tar.gz.sha256) | 100 B | `native/linux/x64` |
+| [dalfox-v3.4.0-macos-aarch64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-aarch64.tar.gz) | 8.5 MiB | `native/darwin/arm64` |
+| [dalfox-v3.4.0-macos-aarch64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-aarch64.tar.gz.sha256) | 101 B | `native/darwin/arm64` |
+| [dalfox-v3.4.0-macos-x86_64.tar.gz](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-x86_64.tar.gz) | 9.1 MiB | `native/darwin/x64` |
+| [dalfox-v3.4.0-macos-x86_64.tar.gz.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-x86_64.tar.gz.sha256) | 100 B | `native/darwin/x64` |
+| [dalfox-v3.4.0-windows-x86_64.zip](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-windows-x86_64.zip) | 9.8 MiB | `native/win/x64` |
+| [dalfox-v3.4.0-windows-x86_64.zip.sha256](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-windows-x86_64.zip.sha256) | 169 B | `native/win/x64` |
+| [dalfox.cdx.xml](https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox.cdx.xml) | 379.6 KiB | `other` |
 
 ## Improve this data
 
@@ -103,4 +103,4 @@ Install metadata for dalfox lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:39:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:35:54Z._
