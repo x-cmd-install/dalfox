@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 155,
       "digest": "sha256:2fc4422095626c793075d8e8f03613ab3fc900109791745e5ed790f7f6d21b98",
-      "download_count": 66,
+      "download_count": 99,
       "created_at": "2026-12-27T11:43:27Z",
       "updated_at": "2026-12-27T11:43:27Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/checksum.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9183208,
       "digest": "sha256:18f20a879ea6981b9141c89babd7cc97494c0147c57b7a682537a6c888156666",
-      "download_count": 92,
+      "download_count": 135,
       "created_at": "2026-12-27T11:49:13Z",
       "updated_at": "2026-12-27T11:49:14Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:acfbc4a2ca52e75f52b6b0913f9319b9e8d501c13354ca5a21402dbbeab40765",
-      "download_count": 34,
+      "download_count": 41,
       "created_at": "2026-12-27T11:49:13Z",
       "updated_at": "2026-12-27T11:49:14Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64-musl.tar.gz.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6090556,
       "digest": "sha256:75b72e8845c63daac2d98bf06879d1c6421d9674c705ad883a41dbbe21365f50",
-      "download_count": 11,
+      "download_count": 22,
       "created_at": "2026-12-27T11:51:00Z",
       "updated_at": "2026-12-27T11:51:01Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.deb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:0e1e1a285211157c80a8a9347f5dca9aeee679de39ce6775cbcd0e615930f24c",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-27T11:51:00Z",
       "updated_at": "2026-12-27T11:51:00Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.deb.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7091140,
       "digest": "sha256:8b4f3cc31f55269ea31673cb2fa24dd9c06ad78f750538ee28da1e6afc51e479",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-27T11:51:00Z",
       "updated_at": "2026-12-27T11:51:11Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:70ee472666ea50e93158abc58bab307544e43c8e6434925b21995d03ba3b2e12",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-12-27T11:51:00Z",
       "updated_at": "2026-12-27T11:51:01Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.rpm.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9240690,
       "digest": "sha256:2bcf46672d802e406abd146fc78c0df1565e96401645336f7cca228f3c052315",
-      "download_count": 190,
+      "download_count": 248,
       "created_at": "2026-12-27T11:49:04Z",
       "updated_at": "2026-12-27T11:49:05Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:334bb9e471221692c0416af0707f2426d215695949450dc2366e3f2a2ffd4e3c",
-      "download_count": 36,
+      "download_count": 48,
       "created_at": "2026-12-27T11:49:04Z",
       "updated_at": "2026-12-27T11:49:05Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-aarch64.tar.gz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9951144,
       "digest": "sha256:3b35b56bb74d4df2fcd40004f3d3997da0fdd1047ec12befa3afc411ff7a35d2",
-      "download_count": 413,
+      "download_count": 552,
       "created_at": "2026-12-27T11:49:08Z",
       "updated_at": "2026-12-27T11:49:24Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64-musl.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:f1c7998b12e350f1bf5797a0f8115d0dd1602058cbb3a70e2ee0bf89f4e42013",
-      "download_count": 95,
+      "download_count": 121,
       "created_at": "2026-12-27T11:49:08Z",
       "updated_at": "2026-12-27T11:49:08Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64-musl.tar.gz.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7017808,
       "digest": "sha256:6f9e2154d19904af9254b556477c2167a5220f21c5c4b192e218524a7216d426",
-      "download_count": 23,
+      "download_count": 34,
       "created_at": "2026-12-27T11:52:38Z",
       "updated_at": "2026-12-27T11:52:39Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:37840907e2a76ef6a97870c8b1323074a0ae762d59966e553bdc9e804494e1ac",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-27T11:52:38Z",
       "updated_at": "2026-12-27T11:52:38Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.deb.sha256"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 7571884,
       "digest": "sha256:7b67cfddeca36d8ae04101b26dcdde6f384abcc8c725ffd44be60806e20b8108",
-      "download_count": 8,
+      "download_count": 12,
       "created_at": "2026-12-27T11:52:38Z",
       "updated_at": "2026-12-27T11:52:48Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.rpm"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:7317dd778f457e62241ba4b72f3959cb9464b691234d33d38d132229cc4bf969",
-      "download_count": 13,
+      "download_count": 16,
       "created_at": "2026-12-27T11:52:38Z",
       "updated_at": "2026-12-27T11:52:38Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.rpm.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 9847689,
       "digest": "sha256:0339fbf1f5739a885511c964468583be9462bf1f8feca1033c8fc8f5851d37c8",
-      "download_count": 819,
+      "download_count": 1181,
       "created_at": "2026-12-27T11:49:38Z",
       "updated_at": "2026-12-27T11:49:52Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:c4bc61edf3e530e135625eb76d5cc92f0295f9e89d1287e6148ef9ce4c3a4921",
-      "download_count": 128,
+      "download_count": 175,
       "created_at": "2026-12-27T11:49:38Z",
       "updated_at": "2026-12-27T11:49:38Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-linux-x86_64.tar.gz.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 8909152,
       "digest": "sha256:6c5872d04774d7d04fd44fa792a96327fc4366bde8501b9f7787dfd33d2e6374",
-      "download_count": 42,
+      "download_count": 52,
       "created_at": "2026-12-27T11:50:14Z",
       "updated_at": "2026-12-27T11:50:15Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-aarch64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:1352ad71a96decc71c877b283b036f50e5ba9c9cf6ecbcaf5db8f52644d64681",
-      "download_count": 22,
+      "download_count": 29,
       "created_at": "2026-12-27T11:50:14Z",
       "updated_at": "2026-12-27T11:50:14Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-aarch64.tar.gz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 9547598,
       "digest": "sha256:bce786d04c1a896b314b4e67145d1463697f22c38e509b34691a842d47965cf7",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-27T11:51:11Z",
       "updated_at": "2026-12-27T11:51:25Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-x86_64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:812c93a316984c2425924f5db7b5bcd24794e25f66ad007319fe9072f928ad6b",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-27T11:51:11Z",
       "updated_at": "2026-12-27T11:51:11Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-macos-x86_64.tar.gz.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 10241896,
       "digest": "sha256:eec1ee17572ebbe62b938181f714c5790abc45e95b3357cf0f0901871bb24b4c",
-      "download_count": 360,
+      "download_count": 480,
       "created_at": "2026-12-27T11:53:08Z",
       "updated_at": "2026-12-27T11:53:09Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-windows-x86_64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 169,
       "digest": "sha256:cf67955bcfcd8631c64f427bcea73cfad811244b9c121e91685093a4768b8516",
-      "download_count": 54,
+      "download_count": 68,
       "created_at": "2026-12-27T11:53:08Z",
       "updated_at": "2026-12-27T11:53:09Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox-v3.4.0-windows-x86_64.zip.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 388671,
       "digest": "sha256:36745307394f5ee376c07cb967206a0ae3956ea99a87c9a81d82b29d6b2f10ca",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-27T11:44:14Z",
       "updated_at": "2026-12-27T11:44:15Z",
       "browser_download_url": "https://github.com/hahwul/dalfox/releases/download/v3.4.0/dalfox.cdx.xml"
