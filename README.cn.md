@@ -14,25 +14,25 @@ x install dalfox
 
 ## 代码洞察
 
-合计: **220,349** 行代码（覆盖前 5 种语言、共 **474** 个文件）。
+合计: **230,465** 行代码（覆盖前 5 种语言、共 **486** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 194,050 | 14,845 | 14,218 | 356 |
-| Toml | 9,625 | 559 | 1,098 | 76 |
+| Rust | 203,970 | 15,016 | 14,622 | 368 |
+| Toml | 9,626 | 560 | 1,098 | 76 |
 | Crystal | 6,563 | 1,925 | 986 | 30 |
 | Json | 3,226 | 0 | 0 | 5 |
-| JavaScript | 2,680 | 143 | 124 | 7 |
+| JavaScript | 2,764 | 149 | 129 | 7 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.4 / 10**
+总评分: **4.8 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 4/17 approved changesets -- score normalized to 2
+- **Code-Review** (0/10) — Found 0/11 approved changesets -- score normalized to 0
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -43,7 +43,7 @@ x install dalfox
 ## 发布
 
 - **最新版本**: `v3.4.0` (2026-12-27)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 24 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install dalfox
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 1278 · **开放 PR**: 0 · **已关闭 issue**: 549 · **开放 issue**: 0 · **提交数**: 3823
+- **发布数**: 85 · **已合并 PR**: 1285 · **开放 PR**: 1 · **已关闭 issue**: 549 · **开放 issue**: 0 · **提交数**: 3830
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 119 | 0 | 1 | 0 | 308 |
-| last60d | 2026-10-31 | 4 | 304 | 0 | 31 | 0 | 509 |
-| 90d | 2026-10-01 | 5 | 399 | 0 | 73 | 0 | 609 |
-| last180d | 2026-07-03 | 9 | 638 | 0 | 106 | 0 | 869 |
-| 360d | 2026-01-04 | 16 | 870 | 0 | 176 | 0 | 1353 |
-| last720d | 2025-01-09 | 19 | 1030 | 0 | 236 | 0 | 2252 |
+| 30d | 2026-12-01 | 2 | 126 | 1 | 1 | 0 | 315 |
+| last60d | 2026-11-01 | 4 | 303 | 1 | 31 | 0 | 516 |
+| 90d | 2026-10-02 | 5 | 405 | 1 | 73 | 0 | 616 |
+| last180d | 2026-07-04 | 9 | 645 | 1 | 106 | 0 | 876 |
+| 360d | 2026-01-05 | 16 | 877 | 1 | 176 | 0 | 1360 |
+| last720d | 2025-01-10 | 19 | 1037 | 1 | 236 | 0 | 2259 |
 
 ## Release 资产
 
@@ -103,4 +103,4 @@ dalfox 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:26:06Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:26:27Z._
