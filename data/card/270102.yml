@@ -1,0 +1,295 @@
+about:
+  description: "🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation."
+  license: MIT
+  homepage: https://dalfox.hahwul.com
+  head: 537b62e
+  archived: false
+  latestVersion: "v3.4.1"
+  latestRelease: "v3.4.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:13:17Z
+timeline:
+  created: 2020-04-12
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 5511
+  watcher: 54
+  fork: 611
+  release: 86
+  contributor: 65
+  pullRequest: 1427
+  issue: 559
+language:
+  Rust: 10058422
+  Crystal: 384910
+totalBytes: 10443332
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 130
+    openPR: 1
+    closedIssue: 11
+    openIssue: 0
+    commit: 438
+  last60d:
+    since: 2026-11-03
+    release: 5
+    mergedPR: 319
+    openPR: 1
+    closedIssue: 41
+    openIssue: 0
+    commit: 639
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 417
+    openPR: 1
+    closedIssue: 83
+    openIssue: 0
+    commit: 739
+  last180d:
+    since: 2026-07-06
+    release: 10
+    mergedPR: 658
+    openPR: 1
+    closedIssue: 116
+    openIssue: 0
+    commit: 999
+  last360d:
+    since: 2026-01-07
+    release: 17
+    mergedPR: 893
+    openPR: 1
+    closedIssue: 186
+    openIssue: 0
+    commit: 1483
+  last720d:
+    since: 2025-01-12
+    release: 20
+    mergedPR: 1053
+    openPR: 1
+    closedIssue: 246
+    openIssue: 0
+    commit: 2383
+total:
+  release: 86
+  mergedPR: 1301
+  openPR: 1
+  closedIssue: 559
+  openIssue: 0
+  commit: 3954
+---
+path: /home/runner/.x-repo/github.com/hahwul/dalfox
+collectedAt: 2027-01-02T07:13:27Z
+loc:
+  Rust:
+    code: 204850
+    comments: 15030
+    blanks: 14657
+    files: 369
+  Toml:
+    code: 9631
+    comments: 561
+    blanks: 1099
+    files: 76
+  Crystal:
+    code: 6563
+    comments: 1925
+    blanks: 986
+    files: 30
+  Json:
+    code: 3259
+    comments: 0
+    blanks: 0
+    files: 6
+  JavaScript:
+    code: 2774
+    comments: 154
+    blanks: 129
+    files: 7
+  Css:
+    code: 2673
+    comments: 88
+    blanks: 47
+    files: 3
+  Html:
+    code: 683
+    comments: 276
+    blanks: 0
+    files: 35
+  Svg:
+    code: 453
+    comments: 7
+    blanks: 7
+    files: 8
+  Python:
+    code: 367
+    comments: 4
+    blanks: 85
+    files: 4
+  Sh:
+    code: 224
+    comments: 21
+    blanks: 8
+    files: 3
+  Nix:
+    code: 174
+    comments: 66
+    blanks: 22
+    files: 2
+  Dockerfile:
+    code: 31
+    comments: 6
+    blanks: 15
+    files: 2
+  Yaml:
+    code: 22
+    comments: 0
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 9415
+    blanks: 3099
+    files: 73
+  Text:
+    code: 0
+    comments: 473
+    blanks: 6
+    files: 4
+total:
+  code: 233380
+  comments: 46173
+  blanks: 21311
+  files: 623
+---
+date: "2026-12-28"
+repo:
+  name: github.com/hahwul/dalfox
+  commit: 458851f412894ebce0d8ff2879916f9e1aed1488
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 4.8
+checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 27 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 0
+    reason: Found 0/11 approved changesets -- score normalized to 0
+    details: null
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: .github/SECURITY.md:1'
+      - 'Info: Found linked content: .github/SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1'
+      - 'Info: Found text in security policy: .github/SECURITY.md:1'
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: untrusted code checkout ''${{ github.event_name == ''workflow_dispatch'' && github.ref_name || github.event.workflow_run.head_branch }}'': .github/workflows/cd-aur.yml:29'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Token-Permissions
+    score: 9
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/cd-ghcr.yml:116'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/cd-ghcr.yml:46'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/cd-release-asset.yml:14'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/cd-release.yml:27'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/ci-contributors.yml:45'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/hwaro.yml:48'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-aur.yml:19'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-chocolatey.yml:22'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-crates.yml:7'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-dockerhub.yml:13'
+      - 'Warn: no topLevel permission defined: .github/workflows/cd-ghcr.yml:1'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-homebrew-tap.yml:7'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-release-asset.yml:7'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-release.yml:18'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cd-snapcraft.yml:9'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-contributors.yml:25'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-docs.yml:31'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-extended.yml:40'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-nix.yml:22'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-packaging.yml:46'
+      - 'Warn: topLevel ''checks'' permission set to ''write'': .github/workflows/ci-security.yml:18'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-security.yml:16'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-tooling.yml:38'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:56'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/hwaro.yml:19'
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE.txt:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/cd-crates.yml:13'
+  - name: Pinned-Dependencies
+    score: 8
+    reason: dependency not pinned by hash detected -- score normalized to 8
+    details:
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/hwaro.yml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/hahwul/dalfox/hwaro.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/hwaro.yml:58: update your workflow using https://app.stepsecurity.io/secureworkflow/hahwul/dalfox/hwaro.yml/main?enable=pin'
+      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:2: pin your Docker image by updating rust:1.100.1-alpine3.23 to rust:1.100.1-alpine3.23@sha256:3157e5819a3f58357087727fe303b55d8a135258d965fc99ad6060f33dd870c3'
+      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:11'
+      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:16'
+      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:24: pin your Docker image by updating alpine:3.25 to alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e'
+      - 'Info:  34 out of  34 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:  51 out of  53 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   4 containerImage dependencies pinned'
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v3.4.0 not signed: https://api.github.com/repos/hahwul/dalfox/releases/499488432'
+      - 'Warn: release artifact v2.13.2 not signed: https://api.github.com/repos/hahwul/dalfox/releases/494853067'
+      - 'Warn: release artifact v2.13.1 not signed: https://api.github.com/repos/hahwul/dalfox/releases/455610052'
+      - 'Warn: release artifact v3.3.0 not signed: https://api.github.com/repos/hahwul/dalfox/releases/438339760'
+      - 'Warn: release artifact v3.2.4 not signed: https://api.github.com/repos/hahwul/dalfox/releases/405845976'
+      - 'Warn: release artifact v3.4.0 is not immutable: https://api.github.com/repos/hahwul/dalfox/releases/499488432'
+      - 'Warn: release artifact v2.13.2 is not immutable: https://api.github.com/repos/hahwul/dalfox/releases/494853067'
+      - 'Warn: release artifact v2.13.1 is not immutable: https://api.github.com/repos/hahwul/dalfox/releases/455610052'
+      - 'Warn: release artifact v3.3.0 is not immutable: https://api.github.com/repos/hahwul/dalfox/releases/438339760'
+      - 'Warn: release artifact v3.2.4 is not immutable: https://api.github.com/repos/hahwul/dalfox/releases/405845976'
+      - 'Warn: release artifact v3.4.0 does not have provenance: https://api.github.com/repos/hahwul/dalfox/releases/499488432'
+      - 'Warn: release artifact v2.13.2 does not have provenance: https://api.github.com/repos/hahwul/dalfox/releases/494853067'
+      - 'Warn: release artifact v2.13.1 does not have provenance: https://api.github.com/repos/hahwul/dalfox/releases/455610052'
+      - 'Warn: release artifact v3.3.0 does not have provenance: https://api.github.com/repos/hahwul/dalfox/releases/438339760'
+      - 'Warn: release artifact v3.2.4 does not have provenance: https://api.github.com/repos/hahwul/dalfox/releases/405845976'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''main'''
+      - 'Warn: branch protection not enabled for branch ''v2'''
+  - name: SAST
+    score: -1
+    reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
+    details: null
+---
